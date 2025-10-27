@@ -2,8 +2,6 @@
 
 - [Home](Home)
 
-- [**Project Overview**](Project_Overview)
-
 - [**ADR**](ADR)
 
 - **Layer**
