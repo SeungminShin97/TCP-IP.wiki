@@ -6,6 +6,9 @@ ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 �
 ### No 
 해당 ADR 문서의 번호입니다.
 
+### Title
+해당 ADR 문서의 제목입니다.
+
 ### Context
 이 결정을 내리게 된 배경을 기술합니다. 
 프로젝트 내에서 해결해야 할 문제, 제약 조건, 고려된 대안 등을 구체적으로 설명합니다.  
