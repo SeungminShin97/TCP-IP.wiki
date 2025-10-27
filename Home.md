@@ -1,11 +1,11 @@
-## 📘 프로젝트 개요
+## 📘 Project Overview
 - **목표:** 패킷의 생성부터 송수신까지 4계층 처리 과정을 직접 구현
 - **언어:** Java 21
 - **라이브러리:** pcap4j
 
 ---
 
-## 🧩 구성
+## 🧩 Structure
 
 - [ADR](ADR)
 - [Application Layer]()
@@ -16,5 +16,5 @@
 
 ---
 
-## 📎 관련 링크
+## 📎 Links
 - [프로젝트 레포지토리](https://github.com/SeungminShin97/tcp-ip)
