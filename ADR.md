@@ -35,6 +35,7 @@ ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 �
 |No|제목|작성 날짜|
 |-|-|-|
 |[Template](_Template_ADR)|템플릿|2025.10.28|
+|ADR-001|JDK 21 선택 이유|2025.10.28|
 
 
 
