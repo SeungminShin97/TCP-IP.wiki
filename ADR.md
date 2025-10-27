@@ -1,7 +1,7 @@
-# ADR이란?
+## ADR이란?
 ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 결정을 내렸을 때 그 과정을 기록해 두는 문서**를 말합니다.
 
-# Structure(구조)
+## Structure(구조)
 
 ### No 
 해당 ADR 문서의 번호입니다.
@@ -28,7 +28,7 @@ ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 �
 ### References
 관련 문서, 링크, RFC, GitHub Discussion 등을 첨부합니다.
 
-# ADR
+## ADR
 |No|제목|작성 날짜|
 |-|-|-|
 |[Template](_Template_ADR)|템플릿|2025.10.28|
