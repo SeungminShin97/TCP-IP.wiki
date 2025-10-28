@@ -18,7 +18,7 @@
 - [Application Layer]()
 - [Transport Layer]()
 - [Internet Layer]()
-- [Network Access Layer]()
+- [Ethernet Layer]()
 - [Link Layer]()
 
 ---
