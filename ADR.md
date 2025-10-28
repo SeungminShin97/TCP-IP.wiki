@@ -37,6 +37,7 @@ ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 �
 |[Template](_Template_ADR)|템플릿|2025.10.28|
 |[[ADR_001]]|JDK 21 선택 이유|2025.10.28|
 |[[ADR_002]]|패킷 데이터 표현에 byte[] 사용|2025.10.28|
+|[[ADR_003]]|chunk 제네릭 제거|2025.10.28|
 
 
 
