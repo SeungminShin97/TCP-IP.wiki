@@ -6,7 +6,7 @@
 
 - **Layer**
   - [1️⃣ Link Layer](Link_Layer)
-  - [2️⃣ Network Access Layer](Network_Access_Layer)
+  - [2️⃣ Ethernet Layer](Ethernet_Layer)
   - [3️⃣ Internet Layer](Internet_Layer)
   - [4️⃣ Transport Layer](Transport_Layer)
   - [5️⃣ Application Layer](Application_Layer)
