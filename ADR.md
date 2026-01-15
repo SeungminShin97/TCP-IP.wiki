@@ -39,6 +39,7 @@ ADR은 Architectural Decision Records의 약자로 **아키텍쳐와 관련된 �
 |[[ADR_002]]|패킷 데이터 표현에 byte[] 사용|2025.10.28|
 |[[ADR_003]]|chunk 제네릭 제거|2025.10.28|
 |[[ADR_004]]|개발 환경에서 Docker 배제|2025.11.09|
+|[[ADR_005]]|Layer 관련 설정 값을 생성자 인자가 아닌 LayerConfig 설정 객체로 대체|2026.01.16|
 
 
 
